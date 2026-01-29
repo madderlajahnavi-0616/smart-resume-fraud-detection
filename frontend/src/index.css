@@ -1,0 +1,81 @@
+@import "tailwindcss";
+/* Verified Tailwind v4 Fix */
+
+@theme {
+  --color-dark-bg: #0B0B0F;
+  --color-dark-surface: #1A1A23;
+  --color-dark-border: #2E2E3A;
+  --color-dark-text: #E2E8F0;
+  --color-dark-muted: #94A3B8;
+
+  --color-primary: #7C3AED;
+  --color-primary-hover: #6D28D9;
+
+  --color-secondary: #10B981;
+  --color-secondary-hover: #059669;
+
+  --color-accent: #F59E0B;
+
+  --font-sans: "Inter", "sans-serif";
+
+  --animate-fade-in: fadeIn 0.5s ease-out;
+  --animate-slide-up: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-card {
+  background-color: color-mix(in srgb, var(--color-dark-surface) 50%, transparent);
+  backdrop-filter: blur(24px);
+  border: 1px solid color-mix(in srgb, var(--color-dark-border) 50%, transparent);
+}
+
+.glow-primary {
+  filter: drop-shadow(0 0 8px color-mix(in srgb, var(--color-primary) 30%, transparent));
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e2e3a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f4e;
+}

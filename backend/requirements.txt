@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+alembic
+python-jose
+passlib[bcrypt]
+python-dotenv
+
+# ML / NLP
+spacy
+scikit-learn
+numpy
+pandas
+
+# Resume parsing
+pdfminer.six
+python-docx
